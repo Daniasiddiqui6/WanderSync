@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>WanderSync – AI-Powered Travel Planner & Smart Itinerary Assistant</title>
+
+  <link rel="icon" href="{{ url_for('static', filename='images/icon.webp') }}" type="image/gif" sizes="16x16">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="AIvent" name="description">
+  <meta content="" name="keywords">
+  <meta content="" name="author">
+  <link href="{{ url_for('static', filename='css/bootstrap.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/vendors.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+  <link id="colors" href="{{ url_for('static', filename='css/colors/scheme-01.css') }}" rel="stylesheet">
+</head>
+
+<body class="dark-scheme">
+
+   <div id="wrapper">
+
+        <div class="float-text show-on-scroll">
+            <span><a href="#">Scroll to top</a></span>
+        </div>
+        <div class="scrollbar-v show-on-scroll"></div>
+
+        <!-- page preloader begin -->
+        <div id="de-loader"></div>
+        <!-- page preloader close -->
+    <header class="transparent">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="de-flex">
+                            <div class="de-flex-col">
+                                <!-- logo begin -->
+                                <div id="logo">
+                                    <a href="{{ url_for('index') }}">
+                                        <img class="logo-main" src="{{ url_for('static', filename='images/logo.png') }}" alt="" >
+                                        <img class="logo-scroll" src="{{ url_for('static', filename='images/logo.png') }}" alt="" >
+                                        <img class="logo-mobile" src="{{ url_for('static', filename='images/logo.png') }}" alt="" >
+                                    </a>
+                                </div>
+                                <!-- logo close -->
+                            </div>
+
+                            <div class="de-flex-col">
+                                <div class="de-flex-col header-col-mid">
+                                    <ul id="mainmenu">
+                                        <li><a class="menu-item" href="#section-hero">Home</a></li>
+                                        <li><a class="menu-item" href="#section-about">About</a></li>
+                                
+                                        <li><a class="menu-item" href="#section-faq">FAQ</a></li>
+                                    
+                                                <li><a class="menu-item" href="{{ url_for('smartai') }}">Smart Ai</a>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="de-flex-col">
+                                <a class="btn-main fx-slide w-100" href="{{ url_for('chatbot') }}"><span>Get Started</span></a>
+
+                                <div class="menu_side_area">
+                                    <span id="menu-btn"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="pYMRGE2_3sPM7Yif7BXrz";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script> 
+<section id="section-hero"
+         class="section-dark no-top no-bottom text-light jarallax relative mh-800"
+         data-video-src="mp4:/static/video/2.mp4">
+            <div class="gradient-edge-top op-6 h-50 color"></div>
+            <div class="gradient-edge-bottom"></div>
+            <div class="sw-overlay op-8"></div>
+            <div class="abs abs-centered z-2 w-80">
+             <div class="container wow scaleIn" data-wow-duration="3s">
+    <div class="row">
+        <div class="col-lg-12 text-center">
+            <div class="subtitle">WanderSync – AI Powered Itinerary Maestro</div>
+            <h1 class="fs-120 text-uppercase fs-sm-12vw mb-4 lh-1">AI-Powered Travel Planner</h1>
+            
+            <!-- Event Date & Location -->
+          
+
+            <div class="spacer-single"></div>
+
+            <!-- Event Description -->
+            <p class="lead mb-4">
+         In only a few seconds, WanderSync, your AI-powered travel companion, can create personalized plans. Simply input your trip goals, and our intelligent algorithm will generate the optimal daily itinerary that incorporates hotels, transportation, attractions, and real-time updates.
+            </p>
+
+            <!-- Highlighted Features -->
+         
+
+            <!-- Buttons -->
+            <a class="btn-main mx-2 fx-slide" href="{{ url_for('login') }}"><span>Login</span></a>
+            <a class="btn-main btn-line mx-2 fx-slide" href="{{ url_for('signup') }}"><span>Sign Up</span></a>
+        </div>
+    </div>
+
+
+                </div>
+            </div>
+
+        </section>
+
+        <section id="section-about" class="bg-dark section-dark text-light">
+            <div class="container">
+                <div class="row  gx-5 align-items-center justify-content-between">
+                    <div class="col-lg-6">
+                        <div class="me-lg-5 pe-lg-5 py-5 my-5">
+    <!-- Subtitle -->
+    <div class="subtitle wow fadeInUp" data-wow-delay=".2s">WanderSync – AI Powered Itinerary Maestro</div>
+    
+    <!-- Heading -->
+    <h2 class="wow fadeInUp" data-wow-delay=".4s">Smart Travel Companion</h2>
+    
+    <!-- Description -->
+    <p class="wow fadeInUp" data-wow-delay=".6s">
+         In only a few seconds, WanderSync, your AI-powered travel companion, can create personalized plans. Simply input your trip goals, and our intelligent algorithm will generate the optimal daily itinerary that incorporates hotels, transportation, attractions, and real-time updates.
+    </p>
+
+    <!-- Key Highlights -->
+    <ul class="ul-check">
+        <li class="wow fadeInUp" data-wow-delay=".8s">Day-by-day itineraries optimized with AI</li>
+    <li class="wow fadeInUp" data-wow-delay=".9s">Live updates on hotels, flights, weather, and events</li>
+    <li class="wow fadeInUp" data-wow-delay="1s">Personalized suggestions based on your interests</li>
+    <li class="wow fadeInUp" data-wow-delay="1.1s">Collaborative trip planning with friends & family</li>
+    <li class="wow fadeInUp" data-wow-delay="1.2s">Download, edit, or share your travel plans instantly</li>
+    </ul>
+</div>
+
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="wow scaleIn">
+                            <img src="{{ url_for('static', filename='images/misc/c1.webp') }}" class="w-100 rotate-animation" alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+      <section class="section-dark p-0" aria-label="section">
+  <!-- Marquee Scrolling Slogans -->
+  <div class="bg-color text-light d-flex py-4 lh-1 rot-2">
+   <div class="de-marquee-list-1 wow fadeInLeft" data-wow-duration="3s">
+  <span class="fs-60 mx-3">Smart Journeys</span>
+  <span class="fs-60 mx-3 op-2">/</span>
+  <span class="fs-60 mx-3">AI Travel Companion</span>
+  <span class="fs-60 mx-3 op-2">/</span>
+  <span class="fs-60 mx-3">Personalized Adventures</span>
+  <span class="fs-60 mx-3 op-2">/</span>
+  <span class="fs-60 mx-3">Plan Smarter, Travel Better</span>
+  <span class="fs-60 mx-3 op-2">/</span>
+  <span class="fs-60 mx-3">Seamless Itineraries</span>
+  <span class="fs-60 mx-3 op-2">/</span>
+  <span class="fs-60 mx-3">Future of Travel</span>
+  <span class="fs-60 mx-3 op-2">/</span>
+  <span class="fs-60 mx-3">WanderSync</span>
+  <span class="fs-60 mx-3 op-2">/</span>
+</div>
+
+    </div>
+  </div>
+
+   <div class="bg-color-2 text-light d-flex py-4 lh-1 rot-min-1 mt-min-20">
+  <div class="de-marquee-list-2 wow fadeInRight" data-wow-duration="3s">
+    <span class="fs-60 mx-3">Smart Journeys</span>
+    <span class="fs-60 mx-3 op-2">/</span>
+    <span class="fs-60 mx-3">AI Travel Guide</span>
+    <span class="fs-60 mx-3 op-2">/</span>
+    <span class="fs-60 mx-3">Seamless Adventures</span>
+    <span class="fs-60 mx-3 op-2">/</span>
+    <span class="fs-60 mx-3">Plan Smarter</span>
+    <span class="fs-60 mx-3 op-2">/</span>
+    <span class="fs-60 mx-3">Explore Freely</span>
+    <span class="fs-60 mx-3 op-2">/</span>
+    <span class="fs-60 mx-3">Future of Travel</span>
+    <span class="fs-60 mx-3 op-2">/</span>
+    <span class="fs-60 mx-3">Wander Without Worry</span>
+    <span class="fs-60 mx-3 op-2">/</span>
+  </div>
+</div>
+
+</section>
+
+<!-- Why Attend Section -->
+<section id="section-why-choose" class="bg-dark section-dark text-light">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-6 offset-lg-3 text-center">
+        <div class="subtitle wow fadeInUp mb-3">Why Choose WanderSync</div>
+        <h2 class="wow fadeInUp" data-wow-delay=".2s">What You’ll Experience</h2>
+        <p class="lead mb-0 wow fadeInUp">
+          WanderSync transforms the way you travel. With <strong>AI-powered
+          planning</strong>, real-time updates, and tailored suggestions,
+          you’ll enjoy trips that are smoother, smarter, and truly
+          personalized.
+        </p>
+      </div>
+    </div>
+
+    <div class="spacer-single"></div>
+
+    <div class="row g-4">
+      <!-- 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="hover">
+          <div class="bg-dark-2 relative rounded-1 overflow-hidden hover-bg-color hover-text-light wow scale-in-mask">
+            <div class="abs p-40 bottom-0 z-2">
+              <div class="relative wow fadeInUp">
+                <h4>Smart Itineraries</h4>
+                <p class="mb-0">AI generates daily travel schedules based on your interests, time, and budget.</p>
+              </div>
+            </div>
+            <div class="gradient-edge-bottom h-100"></div>
+            <img src="{{ url_for('static', filename='images/misc/s3.webp') }}" class="w-100 hover-scale-1-1" alt="Smart Itineraries">
+            <div class="abs w-100 h-100 start-0 top-0 hover-op-1 radial-gradient-color"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="hover">
+          <div class="bg-dark-2 relative rounded-1 overflow-hidden hover-bg-color hover-text-light wow scale-in-mask">
+            <div class="abs p-40 bottom-0 z-2">
+              <div class="relative wow fadeInUp">
+                <h4>Real-Time Updates</h4>
+                <p class="mb-0">Find up-to-date information about events, weather, hotels, and transportation.</p>
+              </div>
+            </div>
+            <div class="gradient-edge-bottom h-100"></div>
+            <img src="{{ url_for('static', filename='images/misc/s4.webp') }}" class="w-100 hover-scale-1-1" alt="Real-Time Updates">
+            <div class="abs w-100 h-100 start-0 top-0 hover-op-1 radial-gradient-color"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="hover">
+          <div class="bg-dark-2 relative rounded-1 overflow-hidden hover-bg-color hover-text-light wow scale-in-mask">
+            <div class="abs p-40 bottom-0 z-2">
+              <div class="relative wow fadeInUp">
+                <h4>Personalized Suggestions</h4>
+                <p class="mb-0">Enjoy suggestions that change based on your preferences and past travel experiences.</p>
+              </div>
+            </div>
+            <div class="gradient-edge-bottom h-100"></div>
+            <img src="{{ url_for('static', filename='images/misc/s5.webp') }}" class="w-100 hover-scale-1-1" alt="Personalized Suggestions">
+            <div class="abs w-100 h-100 start-0 top-0 hover-op-1 radial-gradient-color"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="hover">
+          <div class="bg-dark-2 relative rounded-1 overflow-hidden hover-bg-color hover-text-light wow scale-in-mask">
+            <div class="abs p-40 bottom-0 z-2">
+              <div class="relative wow fadeInUp">
+                <h4>Multi-User Planning</h4>
+                <p class="mb-0">Planning vacations with loved ones using a common platform.</p>
+              </div>
+            </div>
+            <div class="gradient-edge-bottom h-100"></div>
+            <img src="{{ url_for('static', filename='images/misc/s6.webp') }}" class="w-100 hover-scale-1-1" alt="Multi-User Planning">
+            <div class="abs w-100 h-100 start-0 top-0 hover-op-1 radial-gradient-color"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="hover">
+          <div class="bg-dark-2 relative rounded-1 overflow-hidden hover-bg-color hover-text-light wow scale-in-mask">
+            <div class="abs p-40 bottom-0 z-2">
+              <div class="relative wow fadeInUp">
+                <h4>Flexible & Shareable</h4>
+                <p class="mb-0">Plans can be synchronized with your calendar, shared via email, or downloaded as PDFs.</p>
+              </div>
+            </div>
+            <div class="gradient-edge-bottom h-100"></div>
+            <img src="{{ url_for('static', filename='images/misc/s7.webp') }}" class="w-100 hover-scale-1-1" alt="Flexible & Shareable">
+            <div class="abs w-100 h-100 start-0 top-0 hover-op-1 radial-gradient-color"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="hover">
+          <div class="bg-dark-2 relative rounded-1 overflow-hidden hover-bg-color hover-text-light wow scale-in-mask">
+            <div class="abs p-40 bottom-0 z-2">
+              <div class="relative wow fadeInUp">
+                <h4>Future-Ready Travel</h4>
+                <p class="mb-0">AI-driven personalization will usher in the next era of vacation planning.</p>
+              </div>
+            </div>
+            <div class="gradient-edge-bottom h-100"></div>
+            <img src="{{ url_for('static', filename='images/misc/s8.webp') }}" class="w-100 hover-scale-1-1" alt="Future-Ready Travel">
+            <div class="abs w-100 h-100 start-0 top-0 hover-op-1 radial-gradient-color"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+     <section class="bg-dark section-dark text-light pt-80 relative jarallax" aria-label="section">
+    <img src="{{ url_for('static', filename='images/background/2.webp') }}" class="jarallax-img" alt="AI Summit Background">
+    <div class="gradient-edge-top"></div>
+    <div class="gradient-edge-bottom"></div>
+    <div class="sw-overlay op-8"></div>
+    <div class="container relative z-4">
+        <div class="row align-items-center g-5">
+            <div class="col-md-4">
+                <div class="relative w-100 d-inline-block pe-5">
+                    <div class="abs bg-color w-80px h-80px rounded-1 text-center end-0 z-2 wow scaleIn">
+                        <i class="icofont-quote-left text-white fs-40 d-block pt-3"></i>
+                    </div>
+                    <img src="{{ url_for('static', filename='images/misc/s2.png') }}" class="w-100 rounded-1 wow scale-in-mask" alt="Keynote Speaker">
+                </div>
+            </div>
+
+            <div class="col-md-8">
+  <h3 class="fs-32 mb-4 wow fadeInUp">
+    “"Travel is about the experiences, memories, and connections you make along the journey, not just about getting to your goal.Every journey feels distinctively yours thanks to WanderSync.”
+  </h3>
+  <span class="fw-bold">WanderSync Team</span>
+</div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Speakers Section -->
+
+
+
+       
+
+   <section id="section-how-it-works" class="bg-dark section-dark text-light pt-80 relative jarallax" aria-label="How It Works">
+  <img src="{{ url_for('static', filename='images/background/7.webp') }}" class="jarallax-img" alt="Travel background">
+  <div class="gradient-edge-top"></div>
+  <div class="gradient-edge-bottom"></div>
+  <div class="sw-overlay op-7"></div>
+
+  <div class="container relative z-2">
+    <div class="row g-4 gx-5 justify-content-center">
+      <div class="col-lg-8 text-center">
+        <div class="subtitle s2 mb-3 wow fadeInUp" data-wow-delay=".0s">How WanderSync Works</div>
+        <h2 class="wow fadeInUp" data-wow-delay=".2s">Plan Smarter, Travel Better</h2>
+        <p class="lead wow fadeInUp" data-wow-delay=".4s">
+         WanderSync integrates real-time data from reliable travel sources with <strong>Generative AI</strong>. The outcome? Personalized, stress-free itineraries that are sent instantly.
+
+         
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4 justify-content-center mt-4">
+      <!-- Step 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="d-ticket s2 text-center p-4 rounded-1">
+          <h2>1</h2>
+          <h4 class="mb-2">Tell Us Your Plan</h4>
+        <p>Input your hobbies, budget, dates, and destination in plain English.</p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="d-ticket s2 text-center p-4 rounded-1">
+          <h2>2</h2>
+          <h4 class="mb-2">AI Creates Itinerary</h4>
+          <p>Our AI creates a daily itinerary that includes accommodations, sights, and modes of transportation.</p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="d-ticket s2 text-center p-4 rounded-1">
+          <h2>3</h2>
+          <h4 class="mb-2">Get Real-Time Updates</h4>
+          <p>Keep informed on local events, travel advice, and current weather conditions.</p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="d-ticket s2 text-center p-4 rounded-1">
+          <h2>4</h2>
+          <h4 class="mb-2">Personalize & Share</h4>
+         <p>Make changes to your schedule, share it with loved ones, or save it as a PDF.</p>
+        </div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="d-ticket s2 text-center p-4 rounded-1">
+          <h2>5</h2>
+          <h4 class="mb-2">Travel With Confidence</h4>
+         <p>Travel with ease, knowing that WanderSync has you covered.</p> </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+        
+<section id="section-faq" class="bg-dark section-dark text-light">
+  <div class="container">
+    <div class="row g-4">
+      <!-- FAQ Title -->
+      <div class="col-lg-5">
+        <div class="subtitle wow fadeInUp" data-wow-delay=".0s">Everything You Need to Know</div>
+        <h2 class="wow fadeInUp" data-wow-delay=".2s">Frequently Asked Questions</h2>
+        <p class="small text-muted mt-2 wow fadeInUp" data-wow-delay=".3s">
+          Can’t find your answer here? <a href="#section-contact" class="link-light text-decoration-underline">Contact our support team</a>.
+        </p>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="col-lg-7">
+        <div class="accordion s2 wow fadeInUp">
+          <!-- 1 -->
+          <div class="accordion-section">
+            <div class="accordion-section-title" data-tab="#accordion-a1">What is WanderSync?</div>
+            <div class="accordion-section-content" id="accordion-a1">
+             WanderSync is a travel planner powered by <strong>artificial intelligence</strong> that generates customized travel plans for you. It creates intelligent and smooth travel plans by fusing your preferences with up-to-date information on hotels, attractions, transportation, and weather.
+            </div>
+
+            <!-- 2 -->
+            <div class="accordion-section-title" data-tab="#accordion-a2">How does WanderSync work?</div>
+            <div class="accordion-section-content" id="accordion-a2">
+            Enter your destination, spending limit, dates of trip, and hobbies in plain English. A <strong>day-by-day itinerary</strong> with suggestions and changes is automatically generated by our AI.
+            </div>
+
+            <!-- 3 -->
+            <div class="accordion-section-title" data-tab="#accordion-a3">Is WanderSync free?</div>
+            <div class="accordion-section-content" id="accordion-a3">
+             A <strong>free basic version</strong> is available from WanderSync. There are subscription programs that offer premium features including group planning, offline downloading, and enhanced customisation.
+            </div>
+
+            <!-- 4 -->
+            <div class="accordion-section-title" data-tab="#accordion-a4">Can I edit or customize my itinerary?</div>
+            <div class="accordion-section-content" id="accordion-a4">
+             Yes. Prior to finishing your schedule, you can <strong>re-generate</strong> certain days, add, remove, or rearrange activities, and customize it.
+            </div>
+
+            <!-- 5 -->
+            <div class="accordion-section-title" data-tab="#accordion-a5">Does it provide real-time updates?</div>
+            <div class="accordion-section-content" id="accordion-a5">
+             Of course! To keep your plan current, WanderSync incorporates real-time data for events, weather, transportation, and safety alerts.
+            </div>
+
+            <!-- 6 -->
+            <div class="accordion-section-title" data-tab="#accordion-a6">Can I share my trip with others?</div>
+            <div class="accordion-section-content" id="accordion-a6">
+            Yes. Plans can be shared directly with friends and family via email, synced with your calendar, or exported as <strong>PDFs</strong>.
+            </div>
+
+            <!-- 7 -->
+            <div class="accordion-section-title" data-tab="#accordion-a7">Does it support family or group planning?</div>
+            <div class="accordion-section-content" id="accordion-a7">
+             In WanderSync, multi-user cooperation is <strong>supported</strong>. The same itinerary can be jointly created and edited by you and your loved ones.
+            </div>
+
+            <!-- 8 -->
+            <div class="accordion-section-title" data-tab="#accordion-a8">Is my data safe?</div>
+            <div class="accordion-section-content" id="accordion-a8">
+            Yes. WanderSync employs <strong>secure encryption</strong> for all data transfer and storage. Your trip history and personal information are kept confidential.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <section class="bg-dark section-dark text-light pt-80 relative jarallax" aria-label="section">
+            <img src="{{ url_for('static', filename='images/background/3.webp') }}" class="jarallax-img" alt="">
+            <div class="gradient-edge-top"></div>
+            <div class="gradient-edge-bottom"></div>
+            <div class="sw-overlay op-8"></div>
+          <div class="container relative z-2">
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="subtitle wow fadeInUp" data-wow-delay=".0s">Stay in the Loop</div>
+                    <h2 class="wow fadeInUp" data-wow-delay=".2s">Join the Future of Innovation</h2>
+                    <p class="wow fadeInUp" data-wow-delay=".4s">
+                      Making better things takes time. Drop us your email to stay in the know as we work to reduce our environmental impact. We'll share other exciting news and exclusive offers, too.
+                    </p>
+                </div>
+            </div>
+
+           <form class="row justify-content-center" action="https://formspree.io/f/xqadjzyp" method="POST">
+  <div class="col-md-6 col-lg-4 mb-3 wow fadeInUp" data-wow-delay=".6s">
+    <input type="email" name="email" class="form-control form-control-lg text-center" placeholder="Enter Your Email Address" required>
+  </div>
+  <div class="col-auto mb-3 wow fadeInUp" data-wow-delay=".6s">
+   <button type="submit" class="btn-custom">Subscribe</button>
+
+<style>
+    .btn-custom {
+        background-color: rgb(26 30 66);
+        color: white;
+        border: none;
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .btn-custom:hover {
+        background-color: rgb(13, 15, 34);
+        color: white;
+        border: none;
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+</style>
+  </div>
+</form>
+
+
+              <div class="col-12 text-center wow fadeInUp" data-wow-delay=".8s">
+                <div class="form-check d-flex justify-content-center mb-2">
+                  <input class="form-check-input me-2" type="checkbox" value="" id="updatesCheck" checked>
+                  <label class="form-check-label" for="updatesCheck">
+                    Keep me updated on other news and exclusive updates
+                  </label>
+                </div>
+               
+              </div>
+            </form>
+          </div>
+        </section>
+
+    </div>
+  <!-- footer begin -->
+    <footer class="text-light section-dark">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-12">
+                  
+                </div>                    
+            </div>
+        </div>
+        <div class="subfooter">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        Copyright 2025 - WanderSync
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Javascript Files
+    ================================================== -->
+  <script src="{{ url_for('static', filename='js/vendors.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/designesia.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/countdown-custom.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/custom-marquee.js') }}"></script>
+
+</body>
+
+</html>

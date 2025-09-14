@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>WanderSync – AI-Powered Travel Planner & Smart Itinerary Assistant</title>
+
+  <link rel="icon" href="{{ url_for('static', filename='images/icon.webp') }}" type="image/gif" sizes="16x16">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="AIvent" name="description">
+  <meta content="" name="keywords">
+  <meta content="" name="author">
+  <link href="{{ url_for('static', filename='css/bootstrap.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/vendors.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+  <link id="colors" href="{{ url_for('static', filename='css/colors/scheme-01.css') }}" rel="stylesheet">
+</head>
+
+<body class="dark-scheme">
+
+   <div id="wrapper">
+
+        <div class="float-text show-on-scroll">
+            <span><a href="#">Scroll to top</a></span>
+        </div>
+        <div class="scrollbar-v show-on-scroll"></div>
+
+        <!-- page preloader begin -->
+        <div id="de-loader"></div>
+        <!-- page preloader close -->
+    <header class="transparent">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="de-flex">
+                            <div class="de-flex-col">
+                                <!-- logo begin -->
+                                <div id="logo">
+                                    <a href="{{ url_for('index') }}">
+                                        <img class="logo-main" src="{{ url_for('static', filename='images/logo.png') }}" alt="" >
+                                        <img class="logo-scroll" src="{{ url_for('static', filename='images/logo.png') }}" alt="" >
+                                        <img class="logo-mobile" src="{{ url_for('static', filename='images/logo.png') }}" alt="" >
+                                    </a>
+                                </div>
+                                <!-- logo close -->
+                            </div>
+
+                            <div class="de-flex-col">
+                                <div class="de-flex-col header-col-mid">
+                                    <ul id="mainmenu">
+                                        <li><a class="menu-item" href="{{ url_for('index') }}">Home</a></li>
+                                        <li><a class="menu-item" href="#">About</a></li>
+                                
+                                        <li><a class="menu-item" href="#">FAQ</a></li>
+                                    
+                                                <li><a class="menu-item" href="{{ url_for('smartai') }}">Smart Ai</a>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="de-flex-col">
+                                <a class="btn-main fx-slide w-100" href="{{ url_for('chatbot') }}"><span>Get Started</span></a>
+
+                                <div class="menu_side_area">
+                                    <span id="menu-btn"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="pYMRGE2_3sPM7Yif7BXrz";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script> 
+<section id="section-hero"
+         class="section-dark no-top no-bottom text-light jarallax relative mh-800"
+         data-video-src="mp4:/static/video/2.mp4">
+            <div class="gradient-edge-top op-6 h-50 color"></div>
+            <div class="gradient-edge-bottom"></div>
+            <div class="sw-overlay op-8"></div>
+            <div class="abs abs-centered z-2 w-80">
+             <div class="container wow scaleIn" data-wow-duration="3s">
+    <div class="row">
+        <div class="col-lg-12 text-center">
+            <div class="subtitle">WanderSync – Where Four Models Work in Perfect Sync</div>
+            <h1 class="fs-120 text-uppercase fs-sm-12vw mb-4 lh-1">WanderSync Model Hub</h1>
+            
+            <!-- Event Date & Location -->
+          
+
+            <div class="spacer-single"></div>
+
+            <!-- Event Description -->
+            <p class="lead mb-4">
+                WanderSync brings together four advanced models, each designed with a unique capability, working seamlessly to deliver precise, efficient, and scalable outcomes. By combining intelligence, adaptability, and performance, these models create a unified ecosystem that empowers innovation and ensures reliable results across diverse use cases. The power of WanderSync lies in this perfect synchronization — where technology meets simplicity, and complexity turns into clarity            
+            </p>
+
+            <!-- Highlighted Features -->
+         
+
+            <!-- Buttons -->
+            <a class="btn-main mx-2 fx-slide" href="{{ url_for('login') }}"><span>Login</span></a>
+            <a class="btn-main btn-line mx-2 fx-slide" href="{{ url_for('signup') }}"><span>Sign Up</span></a>
+        </div>
+    </div>
+</div>
+</div>
+</section>
+
+     <section id="section-tickets" class="bg-dark section-dark text-light pt-80 relative" aria-label="section">
+  <div class="container relative z-2">
+    <!-- align-items-center = vertical center alignment -->
+    <div class="row gy-4 gx-5 justify-content-center align-items-center">
+      
+      <!-- LEFT SIDE: Iframe Area -->
+      <div class="col-lg-8 text-center">
+        <h2 id="model-title" class="model-heading">GPT-4o Mini</h2>
+        <div id="iframe-wrapper" class="iframe-wrapper">
+          <iframe
+            id="model-iframe"
+            src="https://www.chatbase.co/chatbot-iframe/pYMRGE2_3sPM7Yif7BXrz"
+            width="100%"
+            style="height: 500px; border-radius:8px; margin-top:10px;"
+            frameborder="0"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE: Model List -->
+      <div class="col-lg-4">
+        <h3 class="sidebar-heading">AI Models</h3>
+
+        <div class="d-flex align-items-center border-bottom py-3">
+          <div class="flex-grow-1">
+            <h5 class="model-name mb-0">GPT-4o Mini</h5>
+            <span class="me-4 op-8">⚡ Fast responses</span>
+          </div>
+          <div class="text-end">
+            <a class="btn-main fx-slide w-100"
+               href="#"
+               onclick="switchModel(event,'GPT-4o Mini','https://www.chatbase.co/chatbot-iframe/pYMRGE2_3sPM7Yif7BXrz')">
+               <span>Switch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center border-bottom py-3">
+          <div class="flex-grow-1">
+            <h5 class="model-name mb-0">Claude 3 Haiku</h5>
+            <span class="op-5">📝 Creative Assistant</span>
+          </div>
+          <div class="text-end">
+            <a class="btn-main fx-slide w-100"
+               href="#"
+               onclick="switchModel(event,'Claude 3 Haiku','https://www.chatbase.co/chatbot-iframe/Gc28ioRZGAU1WVlPchAPn')">
+               <span>Switch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center border-bottom py-3">
+          <div class="flex-grow-1">
+            <h5 class="model-name mb-0">Gemini 1.5</h5>
+            <span class="op-5">📊 Handles Data</span>
+          </div>
+          <div class="text-end">
+            <a class="btn-main fx-slide w-100"
+               href="#"
+               onclick="switchModel(event,'Gemini 1.5','https://www.chatbase.co/chatbot-iframe/tF_oWEYuofeLOTKqBmRDM')">
+               <span>Switch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center border-bottom py-3">
+          <div class="flex-grow-1">
+            <h5 class="model-name mb-0">Gemini 2.0</h5>
+            <span class="me-4 op-8">🚀 Advanced AI</span>
+          </div>
+          <div class="text-end">
+            <a class="btn-main fx-slide w-100"
+               href="#"
+               onclick="switchModel(event,'Gemini 2.0','https://www.chatbase.co/chatbot-iframe/lmAIJ2ypl8icHcMqAi9Sc')">
+               <span>Switch</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Heading font smaller */
+  .model-heading {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+  }
+
+  /* Sidebar heading */
+  .sidebar-heading {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  /* Right side list font smaller */
+  .model-name {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  /* Animation */
+  .iframe-wrapper {
+    position: relative;
+    overflow: hidden;
+  }
+  .fade-slide-out {
+    animation: fadeSlideOut 0.6s forwards ease-in-out;
+  }
+  .fade-slide-in {
+    animation: fadeSlideIn 0.6s forwards ease-in-out;
+  }
+
+  @keyframes fadeSlideOut {
+    0% { opacity: 1; transform: translateX(0); }
+    100% { opacity: 0; transform: translateX(-50px); }
+  }
+  @keyframes fadeSlideIn {
+    0% { opacity: 0; transform: translateX(50px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+</style>
+
+<script>
+  function switchModel(event, name, link) {
+    event.preventDefault(); // stop page jump
+
+    const title = document.getElementById("model-title");
+    const iframe = document.getElementById("model-iframe");
+
+    // Animate OUT
+    iframe.classList.remove("fade-slide-in");
+    iframe.classList.add("fade-slide-out");
+
+    // Wait for animation, then switch
+    setTimeout(() => {
+      title.innerText = name;
+      iframe.src = link;
+
+      // Animate IN
+      iframe.classList.remove("fade-slide-out");
+      iframe.classList.add("fade-slide-in");
+    }, 600);
+  }
+</script>
+
+
+    </div>
+
+
+
+        <section class="bg-dark section-dark text-light pt-80 relative jarallax" aria-label="section">
+            <img src="{{ url_for('static', filename='images/background/3.webp') }}" class="jarallax-img" alt="">
+            <div class="gradient-edge-top"></div>
+            <div class="gradient-edge-bottom"></div>
+            <div class="sw-overlay op-8"></div>
+          <div class="container relative z-2">
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="subtitle wow fadeInUp" data-wow-delay=".0s">Stay in the Loop</div>
+                    <h2 class="wow fadeInUp" data-wow-delay=".2s">Join the Future of Innovation</h2>
+                    <p class="wow fadeInUp" data-wow-delay=".4s">
+                      Making better things takes time. Drop us your email to stay in the know as we work to reduce our environmental impact. We'll share other exciting news and exclusive offers, too.
+                    </p>
+                </div>
+            </div>
+
+           <form class="row justify-content-center" action="https://formspree.io/f/xqadjzyp" method="POST">
+  <div class="col-md-6 col-lg-4 mb-3 wow fadeInUp" data-wow-delay=".6s">
+    <input type="email" name="email" class="form-control form-control-lg text-center" placeholder="Enter Your Email Address" required>
+  </div>
+  <div class="col-auto mb-3 wow fadeInUp" data-wow-delay=".6s">
+   <button type="submit" class="btn-custom">Subscribe</button>
+
+<style>
+    .btn-custom {
+        background-color: rgb(26 30 66);
+        color: white;
+        border: none;
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .btn-custom:hover {
+        background-color: rgb(13, 15, 34);
+        color: white;
+        border: none;
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+</style>
+  </div>
+</form>
+
+
+              <div class="col-12 text-center wow fadeInUp" data-wow-delay=".8s">
+                <div class="form-check d-flex justify-content-center mb-2">
+                  <input class="form-check-input me-2" type="checkbox" value="" id="updatesCheck" checked>
+                  <label class="form-check-label" for="updatesCheck">
+                    Keep me updated on other news and exclusive updates
+                  </label>
+                </div>
+               
+              </div>
+            </form>
+          </div>
+        </section>
+
+    </div>
+  <!-- footer begin -->
+    <footer class="text-light section-dark">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-12">
+                  
+                </div>                    
+            </div>
+        </div>
+        <div class="subfooter">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        Copyright 2025 - WanderSync
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Javascript Files
+    ================================================== -->
+  <script src="{{ url_for('static', filename='js/vendors.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/designesia.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/countdown-custom.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/custom-marquee.js') }}"></script>
+
+</body>
+
+</htm
